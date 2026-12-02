@@ -93,5 +93,70 @@ body{
 }
 
 .generos {
-    
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    max-width: 100%;
+    scrollbar-width: none;
 }
+
+.generos::-webkit-scrollbar { display: none; }
+
+.chip {
+    flex: 0 0 auto;
+    padding: 6px 14px;
+    border: 1px solid rgba(245, 230, 211, 0.5);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--crema);
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.chip.activo { background: #6b0a2e; border-color: #e88aa8; }
+
+.orden{
+    display: flex;
+    overflow: hidden;
+    border: 1px solid rgba(245, 230, 211, 0.3);
+    border-radius: 999px;
+}
+
+.orden button {
+    padding: 8px 16px;
+    border: 0;
+    background: transparent;
+    color: #f5e6d3;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.orden button.activo { background: #6b0a2e; }
+
+.rejilla {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 20px;
+}
+
+.portada {
+  display: flex;
+  align-items: flex-end;                                
+  aspect-ratio: 2 / 3;
+  padding: 14px;
+  margin-bottom: 10px;
+  border-radius: 14px;
+}
+.portada.sin-portada {
+  justify-content: center;
+  align-items: center;
+  border: 1px dashed rgba(245, 230, 211, 0.4);
+  background: repeating-linear-gradient(45deg, #3a0a20, #3a0a20 6px, #2a0516 6px, #2a0516 12px);
+}
+.titulo-portada { font-family: Georgia, serif; font-size: 20px; font-weight: 700; }
+.texto-vacio { font-size: 12px; color: rgba(245, 230, 211, 0.6); }
+
+.tarjeta h3 { margin: 0 0 4px; font-size: 15px; }
+.genero, .autor { display: block; font-size: 12px; }
+.genero { color: #e88aa8; }
+.autor { color: rgba(245, 230, 211, 0.7); }
